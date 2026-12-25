@@ -7,7 +7,7 @@ I'm asleep.
 Built because a good application takes 10–15 minutes by hand. Doing 200 of them is not
 possible alongside a full-time job. This does it in one 49-minute run.
 
-![The workflow in n8n](docs/workflow-canvas.png)
+
 
 ---
 
@@ -28,7 +28,7 @@ possible alongside a full-time job. This does it in one 49-minute run.
 **One run:** 320 posts scraped → 282 pass the filter → ~160 have a reachable email → **~200
 applications sent.**
 
-![The morning summary email](docs/daily-summary-email.png)
+
 
 ---
 
@@ -141,6 +141,5 @@ with LinkedIn's terms; this is a portfolio and learning project, run at your own
 
 ---
 
-MIT licensed · Built by **Likhitha Samala** ·
-[Portfolio](https://likhitha-portfolio-neon.vercel.app/) ·
-[GitHub](https://github.com/Likhithasamala)
+
+
